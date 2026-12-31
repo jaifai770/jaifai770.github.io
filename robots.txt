@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://jaifai770.github.io/Royale-Cine/sitemap.xml
